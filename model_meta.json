@@ -1,0 +1,56 @@
+{
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "min": [
+    0.0,
+    44.0,
+    24.0,
+    7.0,
+    14.0,
+    18.2,
+    0.078,
+    21.0
+  ],
+  "max": [
+    17.0,
+    199.0,
+    122.0,
+    99.0,
+    846.0,
+    67.1,
+    2.42,
+    81.0
+  ],
+  "median": [
+    3.0,
+    117.0,
+    72.0,
+    29.0,
+    125.0,
+    32.3,
+    0.3725,
+    29.0
+  ],
+  "importance": {
+    "Glucose": 0.28132382861603866,
+    "BMI": 0.16202997304685093,
+    "Age": 0.11953085785944367,
+    "DiabetesPedigreeFunction": 0.11900603399987766,
+    "Insulin": 0.09558440463468172,
+    "BloodPressure": 0.07606936715723503,
+    "Pregnancies": 0.07522620351346192,
+    "SkinThickness": 0.07122933117241041
+  },
+  "n_estimators": 200,
+  "max_depth": 10,
+  "acc_test": 0.7532467532467533,
+  "recall_positive": 0.5555555555555556
+}
